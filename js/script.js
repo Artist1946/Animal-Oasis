@@ -52,3 +52,31 @@ function toggleLang(){
         location.reload();
     }
 }
+async function send() {
+
+const response = await fetch("https://api.openai.com/v1/chat/completions", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer YOUR_API_KEY"
+  },
+  body: JSON.stringify({
+    model: "gpt-4o-mini",
+    messages: [
+      {
+        role: "system",
+        content: "انت مساعد خاص بموقع بيع هواتف. اسعارنا: ايفون 15 = 900$, سامسونج S24 = 850$"
+      },
+      {
+        role: "user",
+        content: document.getElementById("msg").value
+      }
+    ]
+  })
+});
+
+const data = await response.json();
+document.getElementById("reply").innerText =
+  data.choices[0].message.content;
+
+}
