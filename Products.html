@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/Products.css">
+<link rel="icon" href="Photos/Animal Oasis.png">
+</head>
+
+<body>
+
+<header>
+    <a href="cart.html" class="cart-link">
+🛒
+<span class="cart-count" id="cartCount">0</span>
+</a>
+<div class="logo">🐾 Animal Oasis</div>
+<nav>
+<a href="index.html">الرئيسية</a>
+<a href="#">الخدمات</a>
+<a href="contact.html">تواصل معنا</a>
+<a href="Log in .html">تسجيل الدخول </a>
+<button onclick="toggleMode()">🌙</button>
+</nav>
+</header>
+
+<section class="hero">
+<h1>أفضل مستلزمات الحيوانات الأليفة</h1>
+<p>منتجات صحية، آمنة، ومختارة بعناية لحيوانك المفضل</p>
+<button onclick="scrollToProducts()">تسوق الآن</button>
+</section>
+
+<section class="products" id="products">
+
+<div class="card">
+<img src="Photos/4.jpg">
+<h3>طعام كلاب صحي</h3>
+<p class="price">25 JD</p>
+<button class="buy" onclick="addToCart('طعام كلاب صحي',25)">إضافة للسلة</button>
+</div>
+
+<div class="card">
+<img src="Photos/5.jpg">
+<h3>لعبة تدريب</h3>
+<p class="price">15 JD</p>
+<button class="buy" onclick="addToCart('لعبة تدريب',15)">إضافة للسلة</button>
+</div>
+
+<div class="card">
+<img src="Photos/6.jpg">
+<h3>سرير مريح</h3>
+<p class="price">40 JD</p>
+<button class="buy" onclick="addToCart('سرير مريح',40)">إضافة للسلة</button>
+</div>
+
+<div class="card">
+<img src="Photos/7.jpg">
+<h3>مستلزمات تنظيف</h3>
+<p class="price">10 JD</p>
+<button class="buy" onclick="addToCart('مستلزمات تنظيف',10)">إضافة للسلة</button>
+</div>
+
+<div class="card">
+<img src="Photos/8.jpg">
+<h3>طعام قطط طبيعي</h3>
+<p class="price">20 JD</p>
+<button class="buy" onclick="addToCart('طعام قطط طبيعي',20)">إضافة للسلة</button>
+</div>
+
+<div class="card">
+<img src="Photos/9.jpg">
+<h3>لعبة قطط تفاعلية</h3>
+<p class="price">18 JD</p>
+<button class="buy" onclick="addToCart('لعبة قطط تفاعلية',18)">إضافة للسلة</button>
+</div>
+
+<div class="card">
+<img src="Photos/10.jpg">
+<h3>سرير قطط فاخر</h3>
+<p class="price">35 JD</p>
+<button class="buy" onclick="addToCart('سرير قطط فاخر',35)">إضافة للسلة</button>
+</div>
+
+<div class="card">
+<img src="Photos/11.jpg">
+<h3>مستلزمات تنظيف قطط</h3>
+<p class="price">12 JD</p>
+<button class="buy" onclick="addToCart('مستلزمات تنظيف قطط',12)">إضافة للسلة</button>
+</div>
+
+
+
+</section>
+
+<footer>
+<p>© 2026 Animal Oasis - جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="js/Products.js"></script>
+</body>
+</html>

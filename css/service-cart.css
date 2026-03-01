@@ -1,0 +1,180 @@
+/* ===== Root Colors ===== */
+:root{
+--main:#2e7d32;
+--main-light:#4CAF50;
+--bg:#f1f5f9;
+--card:#ffffff;
+--text:#1f2937;
+--danger:#e53935;
+--shadow:0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* ===== Body ===== */
+body{
+font-family:'Cairo',sans-serif;
+background:var(--bg);
+margin:0;
+padding:40px 20px;
+color:var(--text);
+}
+
+/* ===== Title ===== */
+h1{
+text-align:center;
+margin-bottom:40px;
+font-size:32px;
+}
+
+/* ===== Cart Container ===== */
+.cart{
+max-width:850px;
+margin:auto;
+background:var(--card);
+padding:40px;
+border-radius:25px;
+box-shadow:var(--shadow);
+animation:fadeUp 0.6s ease;
+}
+
+/* ===== Each Item ===== */
+.item{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+border-bottom:1px solid #eee;
+transition:0.3s;
+}
+
+.item:hover{
+transform:translateX(-5px);
+}
+
+.item:last-child{
+border:none;
+}
+
+/* ===== Price & Text ===== */
+.item span{
+font-size:16px;
+}
+
+/* ===== Total ===== */
+.total{
+margin-top:25px;
+font-size:20px;
+font-weight:bold;
+color:var(--main);
+text-align:left;
+}
+
+/* ===== Buttons ===== */
+button{
+border:none;
+padding:10px 22px;
+border-radius:30px;
+cursor:pointer;
+font-size:14px;
+transition:0.3s;
+}
+
+/* Confirm Button */
+.confirm{
+background:linear-gradient(135deg,var(--main),var(--main-light));
+color:white;
+margin-top:20px;
+width:100%;
+padding:14px;
+font-size:16px;
+}
+
+.confirm:hover{
+transform:scale(1.03);
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Delete Button */
+.delete{
+background:var(--danger);
+color:white;
+}
+
+.delete:hover{
+opacity:0.8;
+}
+
+/* ===== Form ===== */
+.form{
+margin-top:30px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input{
+padding:12px;
+border-radius:12px;
+border:1px solid #ddd;
+font-size:14px;
+transition:0.3s;
+}
+
+input:focus{
+outline:none;
+border-color:var(--main);
+box-shadow:0 0 0 3px rgba(76,175,80,0.15);
+}
+
+/* ===== Empty Cart ===== */
+.empty{
+text-align:center;
+color:#777;
+font-size:16px;
+padding:30px 0;
+}
+
+/* ===== Animation ===== */
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* ===== Responsive ===== */
+@media(max-width:768px){
+.cart{
+padding:25px;
+}
+
+.item{
+flex-direction:column;
+align-items:flex-start;
+gap:10px;
+}
+
+.total{
+text-align:right;
+}
+}
+.back-btn{
+background:white;
+color:#2e7d32;
+border:2px solid #2e7d32;
+padding:8px 18px;
+border-radius:30px;
+cursor:pointer;
+margin-bottom:20px;
+transition:0.3s;
+font-weight:bold;
+}
+
+.back-btn:hover{
+background:#2e7d32;
+color:white;
+transform:translateX(-5px);
+}

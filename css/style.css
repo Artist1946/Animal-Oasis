@@ -1,0 +1,423 @@
+/* ================================
+   Root Variables
+================================ */
+:root{
+    --main:#4CAF50;
+    --bg:#ffffff;
+    --text:#222;
+    --header-bg:rgba(0,0,0,0.75);
+}
+
+body.dark{
+    --bg:#111;
+    --text:#fff;
+    --header-bg:rgba(0,0,0,0.95);
+}
+
+/* ================================
+   Global
+================================ */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo',sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    transition:0.3s;
+}
+
+/* ================================
+   Header
+================================ */
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:var(--header-bg);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-wrap{
+    width:50px;
+    height:50px;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.logo{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+
+header h2{
+    color:#fff;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:var(--main);
+}
+
+/* ================================
+   Hero Section
+================================ */
+.hero{
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background-size:cover;
+    background-position:center;
+    opacity:0;
+    transition:1s;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+}
+
+.hero-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:#fff;
+    text-align:center;
+    z-index:10;
+}
+
+.hero-content h1{
+    font-size:55px;
+}
+
+.hero-content p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+.btn{
+    padding:12px 25px;
+    border:none;
+    background:linear-gradient(45deg,#4CAF50,#2e7d32);
+    color:#fff;
+    border-radius:30px;
+    cursor:pointer;
+    margin:5px;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 10px 20px rgba(0,0,0,0.25);
+}
+
+/* Arrows */
+.arrow{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:40px;
+    color:#fff;
+    cursor:pointer;
+    padding:10px;
+    z-index:20;
+}
+
+.arrow.left{ left:20px; }
+.arrow.right{ right:20px; }
+
+/* Dots */
+.dots{
+    position:absolute;
+    bottom:30px;
+    width:100%;
+    text-align:center;
+}
+
+.dot{
+    height:12px;
+    width:12px;
+    background:#fff;
+    display:inline-block;
+    border-radius:50%;
+    margin:0 5px;
+    opacity:0.5;
+    cursor:pointer;
+}
+
+.dot.active{
+    opacity:1;
+    background:var(--main);
+}
+
+/* ================================
+   Sections
+================================ */
+section{
+    padding:120px 20px;
+    text-align:center;
+}
+
+/* ================================
+   About Section
+================================ */
+#about{
+    background:linear-gradient(135deg,#f8f9fa,#e8f5e9);
+}
+
+body.dark #about{
+    background:linear-gradient(135deg,#1a1a1a,#111);
+}
+
+#about h2{
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+#about p{
+    max-width:850px;
+    margin:20px auto;
+    line-height:2;
+    font-size:18px;
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+body.dark #about p{
+    background:#1e1e1e;
+}
+
+#about p:hover{
+    transform:translateY(-6px);
+}
+
+/* ================================
+   Services Section
+================================ */
+#services{
+    padding:120px 20px;
+    text-align:center;
+}
+
+.services-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    margin-top:50px;
+}
+
+.service{
+    background:#f9f9f9;
+    padding:25px;
+    border-radius:20px;
+    width:280px;
+    transition:0.4s;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+body.dark .service{
+    background:#1e1e1e;
+}
+
+.service img{
+    width:100%;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+
+.service:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* ================================
+   Footer (Fixed & Clean)
+================================ */
+footer{
+    width:100%;
+    display:block;
+    background:linear-gradient(135deg,#0f0f0f,#1b1b1b);
+    color:#ccc;
+    padding:30px 20px;
+    text-align:center;
+    margin-top:60px;
+}
+
+/* ================================
+   Controls
+================================ */
+.controls{
+    position:fixed;
+    bottom:20px;
+    left:20px;
+}
+
+/* ================================
+   Responsive
+================================ */
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+    }
+
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-content h1{
+        font-size:35px;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+
+    .services-container{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+#about {
+  max-width: 900px;
+  margin: 40px auto 100px;
+  padding: 0 20px;
+  text-align: right;
+  direction: rtl;
+}
+
+#about h2 {
+  font-size: 38px;
+  margin-bottom: 40px;
+  color: var(--text);
+  font-weight: 700;
+  text-align: center;
+}
+
+#about p {
+  background: #fff;
+  padding: 25px 30px;
+  margin-bottom: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  font-size: 18px;
+  line-height: 1.9;
+  color: var(--text);
+  transition: box-shadow 0.3s ease;
+}
+
+#about p strong {
+  font-weight: 700;
+  color: var(--main);
+}
+
+#about p:hover {
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+body.dark #about p {
+  background: #222;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  color: #eee;
+}
+
+body.dark #about p:hover {
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #about p {
+    font-size: 16px;
+    padding: 20px 25px;
+  }
+
+  #about h2 {
+    font-size: 28px;
+  }
+}
+.bottom-button-wrapper {
+  width: 100%;
+  padding: 30px 0;
+  display: flex;
+  justify-content: center; /* توسيط أفقياً */
+  background: transparent;
+}
+
+.bottom-btn {
+  padding: 14px 40px;
+  background-color: #4CAF50;
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(76, 175, 80, 0.5);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  user-select: none;
+}
+
+.bottom-btn:hover {
+  background-color: #388e3c;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(56, 142, 60, 0.7);
+}
+
+.bottom-btn:active {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(56, 142, 60, 0.6);
+}
+
+.bottom-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.7);
+}

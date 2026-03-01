@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سلة المشتريات</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/cart.css">
+<link rel="icon" href="Photos/Animal Oasis.png">
+</head>
+
+<body>
+
+<header>
+<h2>🛒 سلة المشتريات</h2>
+<a href="Products.html">⬅ الرجوع للمتجر</a>
+</header>
+
+<div class="container">
+
+<div class="products" id="cartItems"></div>
+
+<div class="summary">
+<h3>ملخص الطلب</h3>
+
+<div class="line">
+<span>عدد المنتجات:</span>
+<span id="itemsCount">0</span>
+</div>
+
+<div class="line total">
+<span>الإجمالي:</span>
+<span id="totalPrice">0 JD</span>
+</div>
+
+<div class="payment">
+<h4>طريقة الدفع</h4>
+<div><input type="radio" name="pay"> الدفع عند الاستلام</div>
+<div><input type="radio" name="pay"> بطاقة ائتمان</div>
+<div><input type="radio" name="pay"> Apple Pay</div>
+</div>
+
+<button class="checkout">إتمام الشراء</button>
+</div>
+
+</div>
+
+ <script src="js/cart.js"></script>
+
+</body>
+</html>
